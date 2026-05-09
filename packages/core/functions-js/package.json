@@ -41,7 +41,7 @@
     "bs-logger": "^0.2.6",
     "nanoid": "^3.3.1",
     "openai": "^4.52.5",
-    "testcontainers": "^8.5.1"
+    "testcontainers": "^11.14.0"
   },
   "publishConfig": {
     "access": "public"
